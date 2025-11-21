@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -30,13 +31,13 @@
                     </select>
                 </div>
                 <div class="input-group">
-                    <input type="number" id="to-amount" placeholder="Converted amount" readonly>
+                    <input type="number" id="to-amount" placeholder="Converted amount" disabled>
                 </div>
             </div>
         </div>
         <button class="calculate-btn">Convert</button>
         <div class="result-display">
-            <p>Exchange rate from <span id="display-from-currency"></span> to <span id="display-to-currency"></span> is: <span id="exchange-rate"></span></p>
+            <p id="rates-alert">Exchange rate from <span id="display-from-currency"></span> to <span id="display-to-currency"></span> is:<span id="exchange-rate"></span></p>
         </div>
     </div>
 
